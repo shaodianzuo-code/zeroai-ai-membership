@@ -125,6 +125,15 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 - [常见问题](docs/faq.md)
 - [购买与兑换指南](docs/purchase-guide.md)
 
+## 更多文章
+
+- [国内怎么开通 ChatGPT Plus（付款难点与可选方式）](docs/chatgpt-plus-how-to-subscribe.md)
+- [Claude Pro 值不值得开、适合哪些人](docs/claude-pro-guide.md)
+- [Grok / SuperGrok 是什么、和 GPT 的区别](docs/supergrok-guide.md)
+- [学生用 AI 写论文做 PPT 的选择](docs/ai-for-students.md)
+- [程序员选 Claude 还是 ChatGPT](docs/ai-for-programmers.md)
+- [开 AI 会员避坑清单](docs/avoid-scams.md)
+
 ## 联系
 
 - 咨询与核对：18609523262@163.com
