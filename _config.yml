@@ -1,5 +1,7 @@
 title: ZeroAi
 description: 用人民币开通 ChatGPT Plus、Claude Pro、Grok 会员。质保订阅，不保封号。
 lang: zh-CN
+readme_index:
+  with_frontmatter: true
 theme: jekyll-theme-cayman
 plugins: [jekyll-sitemap]

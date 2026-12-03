@@ -1,6 +1,7 @@
 ---
 title: "用人民币开通 ChatGPT Plus 和 Grok？"
 description: "说明怎样用人民币开通 ChatGPT Plus、Claude Pro 和 SuperGrok，并把会员充到你自己已有的账号。页面只讲充值、兑换和选购时要核对的事，不标价。能在产品网站付款时，优先走那里。具体套餐以商品页当时显示为准。质保订阅，不保封号。"
+permalink: /
 ---
 
 # 用人民币开通 ChatGPT Plus 和 Grok？
