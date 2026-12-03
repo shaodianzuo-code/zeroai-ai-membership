@@ -1,4 +1,9 @@
-# Grok / SuperGrok 是什么、和 GPT 的区别
+---
+title: "Grok 会员代充和 SuperGrok 订阅"
+description: "解释 SuperGrok 订阅和现在的 Grok 个人档位不是简单改名，以及它和 ChatGPT 的一般差别。需要充值时只充到自己的账号，并按商品页上的名称下单。档位以商品页为准。已有旧套餐可继续用。质保订阅，不保封号。"
+---
+
+# Grok 会员代充和 SuperGrok 订阅
 
 Grok 是 xAI 的对话产品。资料里常同时出现 Grok、SuperGrok 和 The X Subscription 这几个名字，容易下错档。这一页只说明公开的档位关系和它与 ChatGPT 的一般差别，方便你决定要不要开通、以及开通时该认哪一个商品名。具体包含什么，以 [xAI 订阅说明](https://docs.grok.com/x-subscription/pricing) 为准。
 
@@ -23,13 +28,13 @@ ChatGPT 是 OpenAI 的综合助手。个人档从免费、Go、Plus 到不同用
 
 这里不比较速度、分数或“谁更强”。模型会更新，这种排名很快就过时，也代替不了你自己的使用感受。
 
-## 开通时要注意的名称
+## Grok 会员代充时要认准名称
 
 商店里的商品名可能仍写作 Grok 或 SuperGrok，档位也可能直接写成 Plus、Premium、Super、Ultra。请同时核对三件事：商品标题、时长、以及商品页写的兑换方式。兑换完成后，到你自己的 Grok / xAI 账号里查看订阅状态。官方也可能发通知邮件，以账号实际收到的为准。
 
 只充到你自己控制的账号。不要把密码、验证码发给任何人。能在 xAI 或对应应用商店用自己的支付方式开通时，直接付款通常更省事。第三方商店不是 xAI 的授权经销商。
 
-和 ChatGPT、Claude 放在一起的选择说明，见 [怎么选](chatgpt-vs-claude-vs-grok.md)。
+和 ChatGPT、Claude 放在一起的选择说明，见 [怎么选](chatgpt-vs-claude-vs-grok.md)。ChatGPT 付款问题见 [国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)。备用店铺：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
 
 ## 常见问题
 

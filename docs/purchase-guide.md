@@ -1,12 +1,17 @@
-# 购买与兑换指南
+---
+title: "ChatGPT Plus 怎么充值到自己账号？"
+description: "一步步说明怎样用人民币下单，把 ChatGPT Plus、Claude Pro 或 Grok 会员充到自己的账号。包含兑换时不要交出密码、卡密当天使用，以及售后怎么联系。不同商品不要混用说明。能否退看商品页。质保订阅，不保封号。"
+---
+
+# ChatGPT Plus 怎么充值到自己账号？
 
 本指南说明如何在 [ZeroAi](https://zeroai.si) 用人民币购买会员，并充到你自己的 ChatGPT、Claude 或 Grok 账号。
 
 ZeroAi 提供**质保订阅，不保封号**。它不是 OpenAI、Anthropic 或 xAI 的官方商店，也不是这些公司的授权经销商。
 
-价格、库存、兑换步骤和质保细节，以各商品页当时显示为准：https://zeroai.si
+价格、库存、兑换步骤和质保细节，以各商品页当时显示为准：[https://zeroai.si](https://zeroai.si)
 
-备用核对入口（16688，商户号 S679986）：https://www.16688.com.cn/shop/S679986
+备用核对入口（16688，商户号 S679986）：[https://www.16688.com.cn/shop/S679986](https://www.16688.com.cn/shop/S679986)
 
 ## 适合谁
 
@@ -69,3 +74,5 @@ ZeroAi 提供**质保订阅，不保封号**。它不是 OpenAI、Anthropic 或 
 
 - 邮箱：18609523262@163.com（咨询与核对）
 - 售后请优先使用站点内工单
+
+相关说明：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[SuperGrok 订阅](supergrok-guide.md)、[常见问题](faq.md)、[CDK 避坑](avoid-scams.md)。

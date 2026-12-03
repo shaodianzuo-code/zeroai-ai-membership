@@ -1,4 +1,9 @@
-# Claude Pro 值不值得开、适合哪些人
+---
+title: "Claude Pro 人民币订阅值得开吗？"
+description: "Claude Pro 面向经常写长文、改稿和写代码的人。本文对照免费档、Pro、Max 和 Ultra 的用量差别，帮助判断值不值得用人民币订阅，以及什么时候先不必开通。有没有货以商品页为准，能自己付款就不必经过商店。质保订阅，不保封号。"
+---
+
+# Claude Pro 人民币订阅值得开吗？
 
 Claude 是 Anthropic 的对话产品。个人档位常见有免费、Pro、Max 和 Ultra。Pro 的公开定位是日常工作：用量高于免费档，付费档通常包含 Claude Code，以及任务安排、项目等能力。值不值得开，取决于你是不是真的会经常用到这些，而不是档位名字高不高。价格和当时包含的模型，以 [Claude 定价页](https://claude.com/pricing) 为准。
 
@@ -35,7 +40,7 @@ Pro 不会自动让回答“一定更好”。它主要解决的是用量和付�
 
 账号需要是你自己的。部分商品在兑换时要填写组织 ID，可在 Claude 网页版「设置 → 账号」中查看，除此之外不要向任何人提供密码或验证码。账号若欠费、逾期，或仍有未到期的同类会员，先读商品页再决定下不下单。能在 Anthropic 网站或应用商店用自己的支付方式开通时，直接走那里通常更省事。
 
-本页只帮助判断档位，不代替商品说明。对照 ChatGPT、Grok 的用途，可以看 [怎么选](chatgpt-vs-claude-vs-grok.md)。
+本页只帮助判断档位，不代替商品说明。对照 ChatGPT、Grok 的用途，可以看 [怎么选](chatgpt-vs-claude-vs-grok.md)。准备开通时看 [充值步骤](purchase-guide.md)，写代码再看 [程序员怎么选](ai-for-programmers.md)。备用店铺：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
 
 ## 常见问题
 

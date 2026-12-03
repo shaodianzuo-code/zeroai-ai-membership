@@ -1,4 +1,9 @@
-# 常见问题
+---
+title: "开通 ChatGPT Plus 会遇到什么问题？"
+description: "集中回答 ChatGPT Plus 能不能用人民币开通、Claude Pro 怎么看档位、SuperGrok 和 CDK 兑换要注意什么。有没有货、能不能退，都以商品页当时的说明为准。本仓库不能下单，也不保存卡密。售后请带上订单号提交工单。质保订阅，不保封号。"
+---
+
+# 开通 ChatGPT Plus 会遇到什么问题？
 
 下面补充 [README](../README.md) 里的常见问题。具体以 [https://zeroai.si](https://zeroai.si) 商品页和结算页当时显示为准。
 
@@ -11,9 +16,6 @@ ZeroAi 提供**质保订阅，不保封号**。它是独立的第三方商店，
 
 **主站和 16688 店铺是什么关系？**  
 主站是 [https://zeroai.si](https://zeroai.si)。16688 上有同名店铺，商户号 S679986，地址是 [https://www.16688.com.cn/shop/S679986](https://www.16688.com.cn/shop/S679986)，可作核对入口。购买建议走主站。
-
-**ZeroAi 和 ZeroTell 是一回事吗？**  
-不是。两者是完全不同的产品。
 
 **这个 GitHub 仓库能下单吗？**  
 不能。本仓库只做公开说明，不是下单系统，也不存储卡密或订单。
@@ -80,3 +82,5 @@ ZeroAi 提供**质保订阅，不保封号**。它是独立的第三方商店，
 - 售后请优先使用 [zeroai.si](https://zeroai.si) 的「个人中心 → 在线工单」，并提供订单号。
 - 咨询与核对可以发邮件到 18609523262@163.com。
 - 商店不会通过站外私信主动联系你。请不要相信冒充客服、向你索要密码或验证码的消息。
+
+相关文章：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[SuperGrok 订阅](supergrok-guide.md)、[怎么充值](purchase-guide.md)、[CDK 避坑](avoid-scams.md)。

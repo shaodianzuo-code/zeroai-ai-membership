@@ -1,4 +1,9 @@
-# ZeroAi：用人民币开通 ChatGPT Plus、Claude Pro、Grok 会员
+---
+title: "用人民币开通 ChatGPT Plus 和 Grok？"
+description: "说明怎样用人民币开通 ChatGPT Plus、Claude Pro 和 SuperGrok，并把会员充到你自己已有的账号。页面只讲充值、兑换和选购时要核对的事，不标价。能在产品网站付款时，优先走那里。具体套餐以商品页当时显示为准。质保订阅，不保封号。"
+---
+
+# 用人民币开通 ChatGPT Plus 和 Grok？
 
 ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币付款，把 **ChatGPT**、**Claude**、**Grok** 等会员开通到**自己已有的账号**。
 
@@ -11,17 +16,18 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 
 ## 目录
 
-- [ZeroAi 是什么](#zeroai-是什么)
-- [目前支持的产品](#目前支持的产品)
-- [怎么购买](#怎么购买)
+- [用人民币开通 AI 会员](#用人民币开通-ai-会员)
+- [ChatGPT Plus、Grok 会员代充和 SuperGrok 订阅](#chatgpt-plusgrok-会员代充和-supergrok-订阅)
+- [ChatGPT Plus 怎么充值](#chatgpt-plus-怎么充值)
 - [ChatGPT、Claude、Grok 怎么选](#chatgptclaude-grok-怎么选)
-- [避坑指南](#避坑指南)
+- [AI 会员 CDK 避坑](#ai-会员-cdk-避坑)
 - [售后规则：质保订阅，不保封号](#售后规则质保订阅不保封号)
 - [常见问题](#常见问题)
 - [更多文档](#更多文档)
+- [更多文章](#更多文章)
 - [联系](#联系)
 
-## ZeroAi 是什么
+## 用人民币开通 AI 会员
 
 许多国内用户已经有自己的 ChatGPT、Claude 或 Grok 账号，但官网或应用商店的付款方式不一定方便使用。ZeroAi 的作用很直接：
 
@@ -33,7 +39,7 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 
 本仓库只做公开说明，方便核对入口、基本规则和常见问题。
 
-## 目前支持的产品
+## ChatGPT Plus、Grok 会员代充和 SuperGrok 订阅
 
 以站点当时在售为准。官方套餐名称会调整，下面只列常见个人档位名称，便于对照，不代表本店一定有货，也不代表官方授权。
 
@@ -51,7 +57,7 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 - [Claude 定价](https://claude.com/pricing)
 - [xAI / Grok 订阅说明](https://docs.grok.com/x-subscription/pricing)
 
-## 怎么购买
+## ChatGPT Plus 怎么充值
 
 通用流程如下，细节以商品页为准。更完整的步骤见 [购买与兑换指南](docs/purchase-guide.md)。
 
@@ -75,7 +81,7 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 
 如果只是偶尔问问，先看各产品的免费档是否够用。付费档主要解决的是用量、可用模型和附带工具，而不是「一定明显更好」。
 
-## 避坑指南
+## AI 会员 CDK 避坑
 
 1. **只充到你自己控制的账号。** 不要使用别人的账号，也不要把自己的账号交给别人登录。
 2. **不要把账号密码、邮箱密码、验证码、恢复码发给任何人**，包括自称客服的人。商店不会通过站外私信主动向你要这些信息。
@@ -127,12 +133,12 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 
 ## 更多文章
 
-- [国内怎么开通 ChatGPT Plus（付款难点与可选方式）](docs/chatgpt-plus-how-to-subscribe.md)
-- [Claude Pro 值不值得开、适合哪些人](docs/claude-pro-guide.md)
-- [Grok / SuperGrok 是什么、和 GPT 的区别](docs/supergrok-guide.md)
-- [学生用 AI 写论文做 PPT 的选择](docs/ai-for-students.md)
-- [程序员选 Claude 还是 ChatGPT](docs/ai-for-programmers.md)
-- [开 AI 会员避坑清单](docs/avoid-scams.md)
+- [国内怎么开通 ChatGPT Plus？](docs/chatgpt-plus-how-to-subscribe.md)
+- [Claude Pro 人民币订阅值得开吗？](docs/claude-pro-guide.md)
+- [Grok 会员代充和 SuperGrok 订阅](docs/supergrok-guide.md)
+- [学生用 AI 写论文、做 PPT 怎么选？](docs/ai-for-students.md)
+- [程序员选 Claude 还是 ChatGPT？](docs/ai-for-programmers.md)
+- [AI 会员 CDK 怎么避坑？](docs/avoid-scams.md)
 
 ## 联系
 
@@ -141,4 +147,4 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 
 ## 说明
 
-本仓库只做公开说明。ZeroAi 与 ZeroTell 以及其他同名或相近名称的产品无关。请自行核对商店入口，并自行判断是否适合通过第三方开通订阅。
+本仓库只做公开说明。请自行核对商店入口，并自行判断是否适合通过第三方开通订阅。
