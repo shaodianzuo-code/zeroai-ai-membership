@@ -1,5 +1,7 @@
 # ZeroAi MCP
 
+MCP 已迁到 [zeroai-mcp](https://github.com/shaodianzuo-code/zeroai-mcp) 仓库。
+
 在 Cursor、Claude、Cline 里查询 [ZeroAi](https://zeroai.si) 商城的 AI 会员与 CDK 商品、库存和购买链接。只读，不下单，也不付款。
 
 质保订阅，不保封号。
