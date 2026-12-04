@@ -140,6 +140,7 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 - [学生用 AI 写论文、做 PPT 怎么选？](docs/ai-for-students.md)
 - [程序员选 Claude 还是 ChatGPT？](docs/ai-for-programmers.md)
 - [AI 会员 CDK 怎么避坑？](docs/avoid-scams.md)
+- [ChatGPT Go、Plus、Pro 有什么区别？](docs/chatgpt-go-plus-pro-difference.md)
 
 ## 联系
 
