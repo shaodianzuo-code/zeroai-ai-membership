@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选"
-description: "对照 ChatGPT 个人档位 Free、Go、Plus、Pro 在消息、推理、图像、研究、记忆和 Codex 上的公开差别，并按使用频率说明先看哪一档。价格以官方定价页和商品页当时显示为准。套餐可能调整。ZeroAi 是第三方商店。质保订阅，不保封号。"
+description: "对照 ChatGPT 个人档位 Free、Go、Plus、Pro 在消息、推理、图像、研究、记忆和 Codex 上的公开差别，并按使用频率说明先看哪一档。价格以官方定价页和商品页当时显示为准。套餐可能调整。ZeroAi 是第三方商店。质保订阅，封号有保障，售后有人管。"
 ---
 
 # ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选
@@ -57,4 +57,4 @@ Pro 可选 3 个用量档位。它由 GPT-6 Astra 提供 Pro 推理，ChatGPT �
 **自己能付款，还要找商店吗？**  
 不必。能在官网用自己的支付方式开通时，直接官方付款更省事。商店只适合暂时没有可用付款方式、并且只充到自己账号的情况。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，不保封号）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）

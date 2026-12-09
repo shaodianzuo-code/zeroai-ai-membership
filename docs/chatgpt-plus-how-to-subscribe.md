@@ -1,6 +1,6 @@
 ---
 title: "国内怎么开通 ChatGPT Plus？"
-description: "国内开通 ChatGPT Plus，常见卡点是付款方式而不是账号本身。本文说明能自己付款就走自己的付款，否则只把会员充到你控制的账号，并列出兑换前要核对的事项。这不是授权经销商。质保订阅，不保封号。"
+description: "国内开通 ChatGPT Plus，常见卡点是付款方式而不是账号本身。本文说明能自己付款就走自己的付款，否则只把会员充到你控制的账号，并列出兑换前要核对的事项。这不是授权经销商。质保订阅，封号有保障，售后有人管。"
 ---
 
 # 国内怎么开通 ChatGPT Plus？
@@ -50,4 +50,4 @@ ChatGPT Plus 是 OpenAI 面向个人用户的一档付费会员，大致位于�
 
 相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[充值步骤](purchase-guide.md)，[常见问题](faq.md)，[CDK 避坑](avoid-scams.md)，[订阅掉了或显示免费版](chatgpt-plus-subscription-dropped.md)，[Claude Pro 人民币订阅](claude-pro-guide.md)，[SuperGrok 订阅](supergrok-guide.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，不保封号）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）

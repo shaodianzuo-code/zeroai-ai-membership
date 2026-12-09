@@ -4,7 +4,7 @@ MCP 已迁到 [zeroai-mcp](https://github.com/shaodianzuo-code/zeroai-mcp) 仓�
 
 在 Cursor、Claude、Cline 里查询 [ZeroAi](https://zeroai.si) 商城的 AI 会员与 CDK 商品、库存和购买链接。只读，不下单，也不付款。
 
-质保订阅，不保封号。
+质保订阅，封号有保障，售后有人管。
 
 ZeroAi 是独立的第三方商店。本服务只查询公开商品信息，并给出 `https://zeroai.si/product/{id}`，由你自己在网站完成购买。价格字段来自商店接口，本说明不标价。
 
@@ -14,7 +14,7 @@ ZeroAi 是独立的第三方商店。本服务只查询公开商品信息，并�
 
 Read-only MCP for the [ZeroAi](https://zeroai.si) storefront. Browse AI membership and CDK products, check stock, and get a purchase link. It does not place orders or take payment.
 
-质保订阅，不保封号。 Subscription warranty applies; account bans are not covered.
+质保订阅，封号有保障，售后有人管。 Subscription warranty, ban protection, and after-sales support included.
 
 ZeroAi is an independent third-party store. The server only reads the public catalog and returns `https://zeroai.si/product/{id}` so you can buy on the site yourself. Price fields are passed through from the store API. This document does not quote them.
 
@@ -47,7 +47,7 @@ Search results use the list endpoint's stock. `check_stock` reads the product de
 
 商品 ID 必须是数字。购买链接只用 `https://zeroai.si/product/{id}`。
 
-成功结果都带有 `disclaimer`：质保订阅，不保封号。
+成功结果都带有 `disclaimer`：质保订阅，封号有保障，售后有人管。
 
 ## 安装 / Install
 

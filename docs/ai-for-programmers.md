@@ -1,6 +1,6 @@
 ---
 title: "程序员选 Claude 还是 ChatGPT？"
-description: "程序员可以按每天的用量和要用的编程工具，在 Claude 与 ChatGPT 之间选择，而不是直接上最高档。本文说明 Claude Code 和 ChatGPT 里的编程辅助各适合什么情况。代码仍要自己测试，不要把密钥贴进对话。质保订阅，不保封号。"
+description: "程序员可以按每天的用量和要用的编程工具，在 Claude 与 ChatGPT 之间选择，而不是直接上最高档。本文说明 Claude Code 和 ChatGPT 里的编程辅助各适合什么情况。代码仍要自己测试，不要把密钥贴进对话。质保订阅，封号有保障，售后有人管。"
 ---
 
 # 程序员选 Claude 还是 ChatGPT？
@@ -52,4 +52,4 @@ Grok 也能回答编程问题，但多数开发者先在 Claude 和 ChatGPT 之�
 **生成的代码出了问题算谁的？**  
 算使用的人。合并前的检查、测试和安全，需要你自己完成。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，不保封号）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）

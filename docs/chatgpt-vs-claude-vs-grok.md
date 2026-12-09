@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT、Claude 和 Grok 该怎么选？"
-description: "按写文章、查资料、写代码和关注较新信息，对照 ChatGPT、Claude 和 Grok 的个人档位名称。帮助决定先看哪一档，不排名，也不承诺使用效果。开通只充到自己的账号。金额以商品页为准。质保订阅，不保封号。"
+description: "按写文章、查资料、写代码和关注较新信息，对照 ChatGPT、Claude 和 Grok 的个人档位名称。帮助决定先看哪一档，不排名，也不承诺使用效果。开通只充到自己的账号。金额以商品页为准。质保订阅，封号有保障，售后有人管。"
 ---
 
 # ChatGPT、Claude 和 Grok 该怎么选？
@@ -13,7 +13,7 @@ description: "按写文章、查资料、写代码和关注较新信息，对照
 - [Claude 定价](https://claude.com/pricing)
 - [xAI / Grok 订阅说明](https://docs.grok.com/x-subscription/pricing)
 
-若你打算通过 [ZeroAi](https://zeroai.si) 用人民币开通，具体在售商品、价格和兑换方式以商店商品页为准。ZeroAi 提供**质保订阅，不保封号**，但不是上述公司的授权经销商。
+若你打算通过 [ZeroAi](https://zeroai.si) 用人民币开通，具体在售商品、价格和兑换方式以商店商品页为准。ZeroAi 提供**质保订阅，封号有保障，售后有人管**，但不是上述公司的授权经销商。
 
 ## 先看使用场景
 
@@ -73,5 +73,5 @@ Grok 由 xAI 提供。根据官方订阅说明：
 - 本页帮助你理解产品差异，不代替商品页。
 - 商店是否在售某一档、用哪种方式开通、质保如何计算，只以 [zeroai.si](https://zeroai.si) 当时商品页为准。
 - 备用核对入口：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
-- 售后规则仍是：**质保订阅，不保封号。** 详见仓库 [首页](../README.md) 和 [常见问题](faq.md)。
+- 售后规则仍是：**质保订阅，封号有保障，售后有人管。** 详见仓库 [首页](../README.md) 和 [常见问题](faq.md)。
 - 分产品看：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[Grok 会员代充和 SuperGrok 订阅](supergrok-guide.md)。
