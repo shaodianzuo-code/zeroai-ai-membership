@@ -49,7 +49,7 @@ ZeroAi 提供**质保订阅，不保封号**。它不是 OpenAI、Anthropic 或 
 
 ### ChatGPT
 
-常见商品会对应 Go、Plus、Pro 等档位，以及网页开通、不同地区或 iOS 等不同方式。请严格按照你所买那一件商品的说明兑换，不要混用其他商品的步骤。
+常见商品会对应 Go、Plus、Pro 等档位，以及网页开通、不同地区或 iOS 等不同方式。请严格按照你所买那一件商品的说明兑换，不要混用其他商品的步骤。兑换前要核对的项目和常见报错，见 [ChatGPT CDK 卡密怎么兑换](chatgpt-cdk-redeem.md)。
 
 ### Claude
 

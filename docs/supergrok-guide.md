@@ -34,7 +34,7 @@ ChatGPT 是 OpenAI 的综合助手。个人档从免费、Go、Plus 到不同用
 
 只充到你自己控制的账号。不要把密码、验证码发给任何人。能在 xAI 或对应应用商店用自己的支付方式开通时，直接付款通常更省事。第三方商店不是 xAI 的授权经销商。
 
-和 ChatGPT、Claude 放在一起的选择说明，见 [怎么选](chatgpt-vs-claude-vs-grok.md)。ChatGPT 付款问题见 [国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)。备用店铺：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
+和 ChatGPT、Claude 放在一起的选择说明，见 [怎么选](chatgpt-vs-claude-vs-grok.md)。各档用量以及 X Premium 和 SuperGrok 的差别，见 [Grok 会员怎么选](x-premium-vs-supergrok.md)。ChatGPT 付款问题见 [国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)。备用店铺：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
 
 ## 常见问题
 

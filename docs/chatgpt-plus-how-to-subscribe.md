@@ -48,6 +48,6 @@ ChatGPT Plus 是 OpenAI 面向个人用户的一档付费会员，大致位于�
 **充到别人账号上可以吗？**  
 不要。只充到你自己控制的账号。共享账号和异常登录带来的限制，不属于订阅本身的质保。
 
-相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[充值步骤](purchase-guide.md)，[常见问题](faq.md)，[CDK 避坑](avoid-scams.md)，[Claude Pro 人民币订阅](claude-pro-guide.md)，[SuperGrok 订阅](supergrok-guide.md)。
+相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[充值步骤](purchase-guide.md)，[常见问题](faq.md)，[CDK 避坑](avoid-scams.md)，[订阅掉了或显示免费版](chatgpt-plus-subscription-dropped.md)，[Claude Pro 人民币订阅](claude-pro-guide.md)，[SuperGrok 订阅](supergrok-guide.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，不保封号）

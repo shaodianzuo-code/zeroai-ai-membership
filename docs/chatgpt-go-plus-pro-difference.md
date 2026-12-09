@@ -41,7 +41,7 @@ Pro 可选 3 个用量档位。它由 GPT-6 Astra 提供 Pro 推理，ChatGPT �
 
 暂时没有能用的官网付款方式时，可以到第三方商店，把订阅充到你自己的账号。ZeroAi（https://zeroai.si）是第三方商店，不是 OpenAI 的合作方，也没有得到 OpenAI 授权。有没有货和质保范围，以商品页当时显示为准。
 
-开通前也可以看 [购买与兑换指南](purchase-guide.md)，以及 [ChatGPT、Claude 和 Grok 怎么选](chatgpt-vs-claude-vs-grok.md)。
+开通前也可以看 [购买与兑换指南](purchase-guide.md)，以及 [ChatGPT、Claude 和 Grok 怎么选](chatgpt-vs-claude-vs-grok.md)。写代码时 Plus 和 Pro 的额度差别，见 [用 Codex 写代码要开哪一档](chatgpt-codex-plus-vs-pro.md)。
 
 ## 常见问题
 

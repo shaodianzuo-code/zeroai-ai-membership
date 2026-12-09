@@ -142,6 +142,11 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 - [AI 会员 CDK 怎么避坑？](docs/avoid-scams.md)
 - [ChatGPT Go、Plus、Pro 有什么区别？](docs/chatgpt-go-plus-pro-difference.md)
 - [ChatGPT、Claude、Grok 会员怎么取消自动续费？](docs/cancel-ai-subscription-auto-renew.md)
+- [ChatGPT CDK 卡密怎么兑换到自己的账号？](docs/chatgpt-cdk-redeem.md)
+- [ChatGPT Plus 订阅掉了、续费失败或显示免费版怎么办？](docs/chatgpt-plus-subscription-dropped.md)
+- [Claude Pro 和 Claude Max 怎么选？](docs/claude-pro-vs-max.md)
+- [X Premium 和 SuperGrok 有什么区别？Grok 会员怎么选](docs/x-premium-vs-supergrok.md)
+- [用 Codex 写代码要开 ChatGPT Plus 还是 Pro？](docs/chatgpt-codex-plus-vs-pro.md)
 
 ## 联系
 
