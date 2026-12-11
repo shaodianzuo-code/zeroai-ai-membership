@@ -61,6 +61,6 @@ description: "ChatGPT CDK 卡密兑换到自己的账号：通用步骤、兑换
 **兑完仍是免费，能不能直接退款？**  
 能否退、质保怎么算，以该商品页为准。先带订单号提交工单，把账号留在自己手里。
 
-相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[充值步骤](purchase-guide.md)，[订阅掉了怎么办](chatgpt-plus-subscription-dropped.md)。
+相关页面：[AI 会员 CDK 卡密是什么？怎么兑换到自己的账号](ai-cdk-kami.md)，[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[充值步骤](purchase-guide.md)，[订阅掉了怎么办](chatgpt-plus-subscription-dropped.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）

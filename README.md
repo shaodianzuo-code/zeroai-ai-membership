@@ -152,6 +152,8 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 - [国内怎么订阅 Claude Pro / Max？用 Claude Code 怎么充值](docs/claude-pro-guoneidingyue.md)
 - [国内怎么开 Grok / SuperGrok 会员？](docs/grok-supergrok-guoneikaitong.md)
 - [ChatGPT Plus 和 Business（原 Team）有什么区别？](docs/chatgpt-plus-vs-business.md)
+- [AI 会员 CDK 卡密是什么？怎么兑换到自己的账号](docs/ai-cdk-kami.md)
+- [ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](docs/chatgpt-plus-pro-quota-2026.md)
 
 ## 联系
 

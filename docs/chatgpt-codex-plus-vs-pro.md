@@ -57,6 +57,6 @@ API 密钥单独计费，不走上面这份包含额度。
 **代码跑不通，换 Pro 就会好吗？**  
 不会。换档增加的是额度和速度模式，不保证生成结果正确。
 
-相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[Go、Plus、Pro 区别](chatgpt-go-plus-pro-difference.md)，[Claude Pro 和 Max](claude-pro-vs-max.md)。
+相关页面：[ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)，[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[Go、Plus、Pro 区别](chatgpt-go-plus-pro-difference.md)，[Claude Pro 和 Max](claude-pro-vs-max.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
