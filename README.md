@@ -157,6 +157,7 @@ ZeroAi 是面向国内用户的第三方 AI 会员商店。你可以用人民币
 - [ChatGPT Plus 在 iPhone App 里订阅和网页订阅有什么区别？](docs/chatgpt-plus-ios-vs-web-subscription.md)
 - [ChatGPT Plus 能多人共用吗？合租和共享账号有哪些风险](docs/chatgpt-plus-account-sharing-risk.md)
 - [ChatGPT 深度研究（Deep Research）怎么用？](docs/chatgpt-deep-research-guide.md)
+- [Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算](docs/claude-code-pro-max-subscription.md)
 
 ## 联系
 
