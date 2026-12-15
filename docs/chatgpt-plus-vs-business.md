@@ -56,4 +56,4 @@ Plus 面向个人，Business 是组织自助开通的共享工作区。帮助中
 **上面的美元价格还能直接用吗？**  
 那是 2026 年 12 月 10 日 [帮助中心](https://help.openai.com/en/articles/8792828-chatgpt-business-overview) 上、多数国家的标价，并注明可能因国家和货币不同。开通前再打开该页核对。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

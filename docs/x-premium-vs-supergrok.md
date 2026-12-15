@@ -66,4 +66,4 @@ description: "说明旧的 X Premium、旧的 SuperGrok 和新的 The X Subscrip
 
 相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[SuperGrok 订阅说明](supergrok-guide.md)，[三家怎么选](chatgpt-vs-claude-vs-grok.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

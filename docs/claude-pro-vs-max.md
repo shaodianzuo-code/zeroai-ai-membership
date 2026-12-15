@@ -67,4 +67,4 @@ Pro 可以按月或按年；定价页把 Max 列为按月。商店是否出售�
 
 相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[Claude Pro 说明](claude-pro-guide.md)，[Codex 与 Plus、Pro](chatgpt-codex-plus-vs-pro.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

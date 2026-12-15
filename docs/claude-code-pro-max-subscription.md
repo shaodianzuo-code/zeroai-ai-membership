@@ -1,6 +1,6 @@
 ---
 title: "Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算"
-description: "按 2026 年 12 月可核对的说明：Claude Code 是终端和受支持编辑器里的编程工具。免费档不含，Pro、Max、Ultra 含在订阅里，并和网页版共用额度。订阅登录和 API Key 按量计费分开算。本页不标价。质保订阅，封号有保障，售后有人管。"
+description: "按 2026 年 12 月可核对的说明：Claude Code 是终端和受支持编辑器里的编程工具。免费档不含，Pro、Max、Ultra 含在订阅里，并和网页版共用额度。订阅登录和 API Key 按量计费分开算。本页不标价。质保订阅，售后有人管。"
 ---
 
 # Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算
@@ -85,4 +85,4 @@ irm https://claude.ai/install.ps1 | iex
 **设了 API Key 还会走订阅吗？**  
 不会。`ANTHROPIC_API_KEY` 会使 Claude Code 按 API 计费。要走订阅，就不要同意使用这把密钥，并用订阅账号登录。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

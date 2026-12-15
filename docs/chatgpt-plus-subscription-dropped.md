@@ -68,4 +68,4 @@ Google Play：在付款用的 Google 账户里看 ChatGPT 订阅是否仍有效�
 
 相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[取消自动续费](cancel-ai-subscription-auto-renew.md)，[CDK 兑换](chatgpt-cdk-redeem.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

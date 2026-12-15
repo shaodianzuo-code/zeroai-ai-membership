@@ -43,4 +43,4 @@ Claude 和 Grok 的个人条款也是这个方向。[Anthropic 消费者条款](
 **团队要用，选 Plus 还是 Business？**  
 每个人自己的 Plus，或一个 Business 工作区里每人一个席位、各自登录。不要把一个 Plus 的密码发到群里。对照见 [Plus 和 Business](chatgpt-plus-vs-business.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，封号有保障，售后有人管）
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
