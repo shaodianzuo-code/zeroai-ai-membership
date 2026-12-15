@@ -12,3 +12,10 @@ description: "购买和档位说明已经移到单独的指南页。本页只保
 - [常见问题](docs/faq.md)
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT、Claude 和 Grok 该怎么选？](docs/chatgpt-vs-claude-vs-grok.md)
+- [国内怎么开通 ChatGPT Plus？](docs/chatgpt-plus-how-to-subscribe.md)
+- [Claude Pro 人民币订阅值得开吗？](docs/claude-pro-guide.md)
+- [SuperGrok 和 Grok 个人档位](docs/supergrok-guide.md)

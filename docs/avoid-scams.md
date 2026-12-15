@@ -21,3 +21,10 @@ description: "只用自己的账号，不要把密码交给任何人，并优先
 不可以。登录应留在你自己手上。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)
+- [国内怎么开通 ChatGPT Plus？](chatgpt-plus-how-to-subscribe.md)
+- [ChatGPT Plus 订阅掉了、续费失败或显示免费版怎么办？](chatgpt-plus-subscription-dropped.md)
+- [ChatGPT、Claude、Grok 订阅常见问题](faq.md)

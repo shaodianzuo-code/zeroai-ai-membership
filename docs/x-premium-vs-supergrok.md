@@ -67,3 +67,10 @@ description: "说明旧的 X Premium、旧的 SuperGrok 和新的 The X Subscrip
 相关页面：[SuperGrok 与 Grok 档位](supergrok-guide.md)，[三家怎么选](chatgpt-vs-claude-vs-grok.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [SuperGrok 和 Grok 个人档位](supergrok-guide.md)
+- [ChatGPT、Claude 和 Grok 该怎么选？](chatgpt-vs-claude-vs-grok.md)
+- [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)
+- [ChatGPT、Claude、Grok 会员怎么取消自动续费？](cancel-ai-subscription-auto-renew.md)

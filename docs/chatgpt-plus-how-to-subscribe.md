@@ -45,3 +45,10 @@ ChatGPT Plus 是 OpenAI 面向个人用户的一档付费会员，大致位于�
 相关页面：[开通前先核对什么](purchase-guide.md)，[常见问题](faq.md)，[怎么保护自己的账号](avoid-scams.md)，[订阅掉了或显示免费版](chatgpt-plus-subscription-dropped.md)，[Claude Pro 说明](claude-pro-guide.md)，[SuperGrok 与 Grok 档位](supergrok-guide.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)
+- [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
+- [ChatGPT Plus 在 iPhone App 里订阅和网页订阅有什么区别？](chatgpt-plus-ios-vs-web-subscription.md)
+- [开通会员时怎么保护自己的账号？](avoid-scams.md)

@@ -68,3 +68,10 @@ Pro 可以按月或按年；定价页把 Max 列为按月。金额以 Claude 定
 相关页面：[Claude Pro 说明](claude-pro-guide.md)，[Codex 与 Plus、Pro](chatgpt-codex-plus-vs-pro.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [Claude Pro 人民币订阅值得开吗？](claude-pro-guide.md)
+- [Claude Pro 用量用完了怎么办？5 小时限额和每周上限说明](claude-usage-limit.md)
+- [Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算](claude-code-pro-max-subscription.md)
+- [ChatGPT、Claude 和 Grok 该怎么选？](chatgpt-vs-claude-vs-grok.md)

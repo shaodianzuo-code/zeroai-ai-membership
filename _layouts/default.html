@@ -1,9 +1,61 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "zh-CN" }}">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8">
-
-{% seo %}
+    {% assign page_title = page.title | default: site.title | default: site.github.repository_name %}
+    {% assign page_description = page.description | default: site.description | default: site.github.project_tagline %}
+    {% assign canonical_url = page.url | absolute_url %}
+    {% assign og_type = "article" %}
+    {% if page.url == "/" or page.url == "/index.html" %}
+      {% assign og_type = "website" %}
+    {% endif %}
+    <title>{{ page_title | escape }} | {{ site.title | escape }}</title>
+    <meta name="description" content="{{ page_description | escape }}">
+    <link rel="canonical" href="{{ canonical_url }}">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <meta property="og:type" content="{{ og_type }}">
+    <meta property="og:title" content="{{ page_title | escape }}">
+    <meta property="og:description" content="{{ page_description | escape }}">
+    <meta property="og:url" content="{{ canonical_url }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ page_title | escape }}">
+    <meta name="twitter:description" content="{{ page_description | escape }}">
+    {% if page.url == "/" or page.url == "/index.html" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": {{ site.title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "inLanguage": "zh-CN"
+    }
+    </script>
+    {% elsif page.path contains "docs/" or page.path == "guide-chatgpt-claude-grok.md" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": {{ page_title | jsonify }},
+      "description": {{ page_description | jsonify }},
+      "inLanguage": "zh-CN",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": {{ canonical_url | jsonify }}
+      },
+      "url": {{ canonical_url | jsonify }},
+      "author": {
+        "@type": "Organization",
+        "name": {{ site.title | jsonify }}
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": {{ site.title | jsonify }}
+      }
+    }
+    </script>
+    {% endif %}
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1">

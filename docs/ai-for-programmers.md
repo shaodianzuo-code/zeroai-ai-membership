@@ -53,3 +53,10 @@ Grok 也能回答编程问题，但多数开发者先在 Claude 和 ChatGPT 之�
 算使用的人。合并前的检查、测试和安全，需要你自己完成。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算](claude-code-pro-max-subscription.md)
+- [用 Codex 写代码要开 ChatGPT Plus 还是 Pro？](chatgpt-codex-plus-vs-pro.md)
+- [Claude Pro 和 Claude Max 怎么选？](claude-pro-vs-max.md)
+- [ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)

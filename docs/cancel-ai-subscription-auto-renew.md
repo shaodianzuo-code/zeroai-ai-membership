@@ -47,3 +47,10 @@ iOS 上的订阅走 Apple，Android 上的订阅走 Google Play，需要到对�
 先分清这笔订阅是在网页、Apple 还是 Google Play。ChatGPT 看不到账单时，换一个浏览器用同一账号再试。Grok 的按钮打不开时，可换无痕窗口或其他浏览器。菜单若和本文不一致，以官方帮助中心为准。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT Plus 在 iPhone App 里订阅和网页订阅有什么区别？](chatgpt-plus-ios-vs-web-subscription.md)
+- [ChatGPT Plus 订阅掉了、续费失败或显示免费版怎么办？](chatgpt-plus-subscription-dropped.md)
+- [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)
+- [ChatGPT、Claude、Grok 订阅常见问题](faq.md)

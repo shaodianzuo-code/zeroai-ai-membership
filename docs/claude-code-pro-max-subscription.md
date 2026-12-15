@@ -86,3 +86,10 @@ irm https://claude.ai/install.ps1 | iex
 不会。`ANTHROPIC_API_KEY` 会使 Claude Code 按 API 计费。要走订阅，就不要同意使用这把密钥，并用订阅账号登录。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [Claude Pro 和 Claude Max 怎么选？](claude-pro-vs-max.md)
+- [Claude Pro 用量用完了怎么办？5 小时限额和每周上限说明](claude-usage-limit.md)
+- [程序员选 Claude 还是 ChatGPT？](ai-for-programmers.md)
+- [Claude Pro 人民币订阅值得开吗？](claude-pro-guide.md)

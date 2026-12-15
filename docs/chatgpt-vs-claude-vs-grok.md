@@ -71,3 +71,10 @@ Grok 由 xAI 提供。根据官方订阅说明：
 分产品看：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 说明](claude-pro-guide.md)、[SuperGrok 与 Grok 档位](supergrok-guide.md)。更多问答见 [常见问题](faq.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
+- [Claude Pro 和 Claude Max 怎么选？](claude-pro-vs-max.md)
+- [X Premium 和 SuperGrok 有什么区别？Grok 会员怎么选](x-premium-vs-supergrok.md)
+- [程序员选 Claude 还是 ChatGPT？](ai-for-programmers.md)

@@ -67,3 +67,10 @@ Apple 续费因付款问题失败时，订阅不会自动取消。ChatGPT 里可
 先在 Apple 取消并确认不会再续费，等当前已付周期结束，再在网页订阅。两边同时有效，就会各扣各的。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [国内怎么开通 ChatGPT Plus？](chatgpt-plus-how-to-subscribe.md)
+- [ChatGPT、Claude、Grok 会员怎么取消自动续费？](cancel-ai-subscription-auto-renew.md)
+- [ChatGPT Plus 订阅掉了、续费失败或显示免费版怎么办？](chatgpt-plus-subscription-dropped.md)
+- [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)

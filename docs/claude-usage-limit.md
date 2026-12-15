@@ -54,3 +54,10 @@ claude.ai、Claude Code 和 Claude Desktop 计入同一用量池。定价页也�
 可以等到重置，可以按帮助中心打开用量积分，也可以在 Pro 经常不够时再看 Max 或 Ultra。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [Claude Pro 和 Claude Max 怎么选？](claude-pro-vs-max.md)
+- [Claude Pro 人民币订阅值得开吗？](claude-pro-guide.md)
+- [Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算](claude-code-pro-max-subscription.md)
+- [ChatGPT、Claude、Grok 会员怎么取消自动续费？](cancel-ai-subscription-auto-renew.md)

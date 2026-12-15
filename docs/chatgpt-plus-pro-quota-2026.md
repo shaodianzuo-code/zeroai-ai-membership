@@ -1,3 +1,8 @@
+---
+title: "ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比"
+description: "说明 ChatGPT Plus 与 Pro 在用量、五小时周期、上下文长度和适用人群上的差别。额度是否够用，以 OpenAI 官网当时说明为准。"
+---
+
 # ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比
 
 *更新于 2026 年 12 月*
@@ -81,3 +86,10 @@ OpenAI 帮助中心说明，从 2026 年 12 月开始，Plus、Pro 等套餐的�
 相关页面：[用 Codex 写代码要开 ChatGPT Plus 还是 Pro](chatgpt-codex-plus-vs-pro.md)，[ChatGPT Go、Plus、Pro 有什么区别](chatgpt-go-plus-pro-difference.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
+- [用 Codex 写代码要开 ChatGPT Plus 还是 Pro？](chatgpt-codex-plus-vs-pro.md)
+- [ChatGPT Plus 和 ChatGPT Business（原 Team）有什么区别？个人和小团队怎么选](chatgpt-plus-vs-business.md)
+- [程序员选 Claude 还是 ChatGPT？](ai-for-programmers.md)

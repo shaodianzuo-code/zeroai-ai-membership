@@ -56,3 +56,10 @@ Pro 可选 3 个用量档位。它由 GPT-6 Astra 提供 Pro 推理，ChatGPT �
 不必。能在官网用自己的支付方式开通时，直接在官网完成。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)
+- [ChatGPT Plus 和 ChatGPT Business（原 Team）有什么区别？个人和小团队怎么选](chatgpt-plus-vs-business.md)
+- [国内怎么开通 ChatGPT Plus？](chatgpt-plus-how-to-subscribe.md)
+- [ChatGPT、Claude 和 Grok 该怎么选？](chatgpt-vs-claude-vs-grok.md)

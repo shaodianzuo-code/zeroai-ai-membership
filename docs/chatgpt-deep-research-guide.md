@@ -53,3 +53,10 @@ Business 的包含次数，这次核对的帮助页同样没有给出固定条�
 能在官网用自己的支付方式开通，就直接开通。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
+- [ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)
+- [学生用 AI 写论文、做 PPT 怎么选？](ai-for-students.md)
+- [ChatGPT、Claude 和 Grok 该怎么选？](chatgpt-vs-claude-vs-grok.md)

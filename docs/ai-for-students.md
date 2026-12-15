@@ -56,3 +56,10 @@ description: "学生用 ChatGPT、Claude 或 Grok 写论文、做 PPT 时，可�
 不建议。账号由你自己控制更合适。多人共用、频繁更换登录环境，可能影响账号状态，这和会员档位无关。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+
+## 相关文章
+
+- [ChatGPT、Claude 和 Grok 该怎么选？](chatgpt-vs-claude-vs-grok.md)
+- [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
+- [Claude Pro 人民币订阅值得开吗？](claude-pro-guide.md)
+- [ChatGPT 深度研究（Deep Research）怎么用？](chatgpt-deep-research-guide.md)
