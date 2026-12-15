@@ -80,7 +80,6 @@ ZeroAi 提供**质保订阅，封号有保障，售后有人管**。它是独立
 ## 售后怎么联系
 
 - 售后请优先使用 [zeroai.si](https://zeroai.si) 的「个人中心 → 在线工单」，并提供订单号。
-- 咨询与核对可以发邮件到 18609523262@163.com。
 - 商店不会通过站外私信主动联系你。请不要相信冒充客服、向你索要密码或验证码的消息。
 
 相关文章：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[SuperGrok 订阅](supergrok-guide.md)、[怎么充值](purchase-guide.md)、[CDK 避坑](avoid-scams.md)。

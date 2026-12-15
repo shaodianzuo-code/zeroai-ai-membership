@@ -72,7 +72,6 @@ ZeroAi 提供**质保订阅，封号有保障，售后有人管**。它不是 Op
 
 ## 联系
 
-- 邮箱：18609523262@163.com（咨询与核对）
 - 售后请优先使用站点内工单
 
 相关说明：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[SuperGrok 订阅](supergrok-guide.md)、[常见问题](faq.md)、[CDK 避坑](avoid-scams.md)。
