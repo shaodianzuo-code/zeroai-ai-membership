@@ -119,7 +119,7 @@ try {
   samples.get_purchase_guide = guide.json;
   const guideBody = guide.json as { purchase_url?: string; text?: string; disclaimer?: string };
   assert(guideBody.purchase_url === 'https://zeroai.si/product/27', 'guide link');
-  assert(guideBody.text?.includes('不能代下单'), 'guide steps');
+  assert(guideBody.text?.includes('这个工具不下单，也不付款'), 'guide steps');
   assert(guideBody.disclaimer === '质保订阅，售后有人管。', 'guide disclaimer');
 
   const guideHome = await call(client, 'get_purchase_guide', {});

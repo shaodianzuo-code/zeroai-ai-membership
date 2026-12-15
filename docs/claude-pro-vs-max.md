@@ -1,6 +1,6 @@
 ---
 title: "Claude Pro 和 Claude Max 怎么选？"
-description: "对照 Claude Pro 和 Claude Max 的用量、Claude Code 和适合人群。Pro 面向日常，Max 约为 Pro 的 5 倍用量。没有固定条数，金额以 Claude 定价页为准。本页不标价。质保以商品页为准。"
+description: "对照 Claude Pro 和 Claude Max 的用量、Claude Code 和适合人群。Pro 面向日常，Max 约为 Pro 的 5 倍用量。没有固定条数，金额以 Claude 定价页为准。本页不标价。"
 ---
 
 # Claude Pro 和 Claude Max 怎么选？
@@ -44,9 +44,9 @@ Pro 已经包含 Claude Code。写代码本身不是跳到 Max 的理由。先�
 
 ## 开通时只看你这一档
 
-Pro 可以按月或按年；定价页把 Max 列为按月。商店是否出售某一档，以商品页为准，不能从本页推断一定有货。部分商品兑换时要填写组织 ID，可在 Claude 网页版「设置 → 账号」查看。除此之外不要提供密码或验证码。
+Pro 可以按月或按年；定价页把 Max 列为按月。金额以 Claude 定价页为准。不要把密码交给任何人。
 
-能在 Anthropic 的网站或应用商店用自己的支付方式开通时，直接在那里完成通常更省事。第三方商店不是 Anthropic 的授权经销商。档位值不值得开，还可以看 [Claude Pro 人民币订阅](claude-pro-guide.md)。
+能在 Anthropic 的网站或应用商店用自己的支付方式开通时，直接在那里完成。档位还可以看 [Claude Pro 说明](claude-pro-guide.md)。
 
 ## 常见问题
 
@@ -65,6 +65,6 @@ Pro 可以按月或按年；定价页把 Max 列为按月。商店是否出售�
 **额度用完会掉回免费档吗？**  
 不会。等到额度恢复，或按官方说明使用用量积分。订阅是否还在，看账单页，不看某一次对话被限制。
 
-相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[Claude Pro 说明](claude-pro-guide.md)，[Codex 与 Plus、Pro](chatgpt-codex-plus-vs-pro.md)。
+相关页面：[Claude Pro 说明](claude-pro-guide.md)，[Codex 与 Plus、Pro](chatgpt-codex-plus-vs-pro.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

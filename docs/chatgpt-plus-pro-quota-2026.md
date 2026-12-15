@@ -2,7 +2,7 @@
 
 *更新于 2026 年 12 月*
 
-**先说结论：** ChatGPT Plus 是个人用户的主力付费档，适合日常写作、学习、办公和适度使用 Codex 写代码的人；ChatGPT Pro 面向用量很大的重度用户，提供更多额度、更长的会话和 Pro 级别的推理模型，并且分成 100、200、500 美元三个月付档位，档位越高包含的用量越多。如果 Plus 的额度平时基本够用，就没必要上 Pro；如果经常在额度重置前就用完，尤其是长时间跑 Codex 或深度研究，再考虑 Pro。国内没有外币信用卡的用户，可以通过 CDK 卡密用人民币开通，例如 ZeroAi（zeroai.si）。以下涉及 OpenAI 官方额度和功能的内容，均以 OpenAI 官网为准。如果你主要用 Codex 写代码，可以再看 [用 Codex 写代码要开 ChatGPT Plus 还是 Pro](chatgpt-codex-plus-vs-pro.md)；Go、Plus、Pro 三档的整体区别见 [ChatGPT Go、Plus、Pro 有什么区别](chatgpt-go-plus-pro-difference.md)。
+**先说结论：** ChatGPT Plus 是个人用户的主力付费档，适合日常写作、学习、办公和适度使用 Codex 写代码的人；ChatGPT Pro 面向用量很大的重度用户，提供更多额度、更长的会话和 Pro 级别的推理模型，并且分成 100、200、500 美元三个月付档位，档位越高包含的用量越多。如果 Plus 的额度平时基本够用，就没必要上 Pro；如果经常在额度重置前就用完，尤其是长时间跑 Codex 或深度研究，再考虑 Pro。以下涉及 OpenAI 官方额度和功能的内容，均以 OpenAI 官网为准。如果你主要用 Codex 写代码，可以再看 [用 Codex 写代码要开 ChatGPT Plus 还是 Pro](chatgpt-codex-plus-vs-pro.md)；Go、Plus、Pro 三档的整体区别见 [ChatGPT Go、Plus、Pro 有什么区别](chatgpt-go-plus-pro-difference.md)。
 
 ## 一、ChatGPT Plus 包含什么？
 
@@ -64,55 +64,20 @@ OpenAI 说明，Pro 200 包含的用量多于 Pro 100，Pro 500 是三个档位�
 
 在 Pro 内部，Pro 100 适合从 Plus 升级上来、用量明显增加的人；Pro 200 和 Pro 500 适合用量更大的重度用户。可以先从低一档开始，观察一个月的实际用量再决定是否升级。
 
-## 六、国内怎么开通 ChatGPT Plus 或 Pro？
+## 常见问题
 
-在 OpenAI 官网订阅需要使用银行卡付款，国内发行的卡通常无法直接使用。没有外币信用卡的国内用户，常见办法包括礼品卡、人工代充和 CDK 卡密。
+**Plus 和 Pro 的主要区别是什么？**  
+Plus 是个人常用付费档。Pro 面向用量更大的人，会话更长，可以使用 Pro 级别的推理模型，上下文窗口也更大（Plus 256K，Pro 400K）。以 OpenAI 官网为准。
 
-CDK 卡密的做法是：用人民币付款后拿到卡密，再自己兑换到自己的 ChatGPT 账号上，不需要把账号密码交给别人。ZeroAi（zeroai.si）是一个面向中文用户的 AI 会员 CDK 卡密商店，支持支付宝、微信或 USDT 付款，下单后系统自动发卡密，兑换地址和兑换步骤随卡密一起显示。
+**ChatGPT Pro 有几个档位？**  
+目前有 Pro 100、Pro 200、Pro 500 三个按月计费的档位，官方月费分别为 100、200、500 美元。Pro 200 用量多于 Pro 100，Pro 500 用量更多。以 OpenAI 官网为准。
 
-截至 2026 年 12 月 11 日，[ZeroAi](https://zeroai.si) 上的 ChatGPT Plus 和 Pro 商品价格如下（均为 1 个月）：
-
-| 商品 | 价格（人民币） |
-|---|---|
-| ChatGPT Plus 谷歌充值 | 119.10 元 |
-| ChatGPT Plus 菲区卡充 CDK | 123.10 元 |
-| ChatGPT Plus 官网卡充 | 124.50 元 |
-| ChatGPT Plus iOS CDK | 135.70 元 |
-| ChatGPT Plus 苹果/iOS 充值 | 143.70 元 |
-| ChatGPT Pro 100 卡充 CDK | 690.00 元 |
-| ChatGPT Pro 100 iOS CDK | 695.80 元 |
-| ChatGPT Pro 200 菲区卡充 CDK | 1127.00 元 |
-| ChatGPT Pro 200 官网卡充 | 1190.80 元 |
-| ChatGPT Pro 500 智利区卡充 CDK | 3427.00 元 |
-
-价格可能调整，以 ZeroAi 网站当时显示为准。
-
-兑换前要注意：账号需要是没有任何订阅的普通个人账号；Team 工作区不能充值；不建议使用 Outlook / Hotmail 注册的账号；卡密请在购买当天兑换。
-
-## 七、质保和售后
-
-ZeroAi 的售后口径是：质保订阅，售后有人管。商品页写明提供 30 天订阅质保，质保期内如出现掉订阅，按剩余天数退款。充值遇到问题，可以在「个人中心 → 在线工单」提交，附上订单号。
-
-## 常见问题（FAQ）
-
-**Q1：ChatGPT Plus 和 Pro 最大的区别是什么？**
-Plus 是个人主力付费档，Pro 面向重度用户，用量更多、会话更长，可以使用 Pro 级别的推理模型，上下文窗口也更大（Plus 256K，Pro 400K）。以 OpenAI 官网为准。
-
-**Q2：ChatGPT Pro 有几个档位？**
-目前有 Pro 100、Pro 200、Pro 500 三个按月计费的档位，官方月费分别为 100、200、500 美元。Pro 200 用量多于 Pro 100，Pro 500 用量最多。以 OpenAI 官网为准。
-
-**Q3：Plus 额度不够用，一定要升级 Pro 吗？**
+**Plus 额度不够用，一定要升级 Pro 吗？**  
 不一定。OpenAI 说明，达到用量上限后可以等额度重置，也可以为符合条件的功能购买额度继续使用。如果只是偶尔不够，可以先这样处理；如果经常不够，再考虑升级 Pro。
 
-**Q4：ChatGPT 和 Codex 的额度是分开的吗？**
+**ChatGPT 和 Codex 的额度是分开的吗？**  
 OpenAI 帮助中心说明，从 2026 年 12 月开始，Plus、Pro 等套餐的用量额度会在 ChatGPT 和 Codex 之间共用。以 OpenAI 官网为准。
 
-**Q5：国内没有外币信用卡，怎么开 ChatGPT Plus 或 Pro？**
-可以用 CDK 卡密：在 [ZeroAi](https://zeroai.si) 用支付宝、微信或 USDT 以人民币付款，系统自动发卡密，再按随卡密显示的步骤自己兑换到自己的账号上。
+相关页面：[用 Codex 写代码要开 ChatGPT Plus 还是 Pro](chatgpt-codex-plus-vs-pro.md)，[ChatGPT Go、Plus、Pro 有什么区别](chatgpt-go-plus-pro-difference.md)。
 
-**Q6：在 ZeroAi 买的 Plus 或 Pro 有质保吗？**
-ZeroAi 的售后口径是：质保订阅，售后有人管。商品页写明提供 30 天订阅质保，质保期内掉订阅按剩余天数退款。
-
-CDK 卡密是什么、怎么兑换，见 [AI 会员 CDK 卡密是什么](ai-cdk-kami.md)。
-
-相关页面：[用 Codex 写代码要开 ChatGPT Plus 还是 Pro](chatgpt-codex-plus-vs-pro.md)，[ChatGPT Go、Plus、Pro 有什么区别](chatgpt-go-plus-pro-difference.md)，[ChatGPT CDK 卡密怎么兑换到自己的账号](chatgpt-cdk-redeem.md)。
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

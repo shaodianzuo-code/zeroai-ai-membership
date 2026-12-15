@@ -1,6 +1,6 @@
 ---
 title: "Claude Pro 人民币订阅值得开吗？"
-description: "Claude Pro 面向经常写长文、改稿和写代码的人。本文对照免费档、Pro、Max 和 Ultra 的用量差别，帮助判断值不值得用人民币订阅，以及什么时候先不必开通。有没有货以商品页为准，能自己付款就不必经过商店。质保订阅，售后有人管。"
+description: "Claude Pro 面向经常写长文、改稿和写代码的人。本文对照免费档、Pro、Max 和 Ultra 的用量差别，帮助判断什么时候先不必开通。金额以官方定价页为准。"
 ---
 
 # Claude Pro 人民币订阅值得开吗？
@@ -32,15 +32,15 @@ Pro 不会自动让回答“一定更好”。它主要解决的是用量和付�
 
 - **Pro**：日常工作。先确认这一档够不够。
 - **Max**：面向全天、更高强度的使用，用量高于 Pro。官方页面常以 Pro 用量的倍数来说明。
-- **Ultra**：面向更长、更重的任务，用量再高于 Max。部分条件以官方对账号验证的说明为准。
+- **Ultra**：面向更长、更重的任务，用量再高于 Max。部分条件以官方说明为准。
 
-只有 Pro 的用量经常不够，或你明确需要更高档里的用量时，再比较 Max 或 Ultra。商店是否出售某一档，以商品页为准，不能从本页推断一定有货。
+只有 Pro 的用量经常不够，或你明确需要更高档里的用量时，再比较 Max 或 Ultra。
 
 ## 如果准备开通
 
-账号需要是你自己的。部分商品在兑换时要填写组织 ID，可在 Claude 网页版「设置 → 账号」中查看，除此之外不要向任何人提供密码或验证码。账号若欠费、逾期，或仍有未到期的同类会员，先读商品页再决定下不下单。能在 Anthropic 网站或应用商店用自己的支付方式开通时，直接走那里通常更省事。
+账号需要是你自己的。不要把密码交给任何人。能在 Anthropic 网站或应用商店用自己的支付方式开通时，直接在那里完成。
 
-本页只帮助判断档位，不代替商品说明。Pro 和 Max 的用量倍数见 [Claude Pro 和 Claude Max 怎么选](claude-pro-vs-max.md)。对照 ChatGPT、Grok 的用途，可以看 [怎么选](chatgpt-vs-claude-vs-grok.md)。准备开通时看 [充值步骤](purchase-guide.md)，写代码再看 [程序员怎么选](ai-for-programmers.md)。备用店铺：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
+本页只帮助判断档位，不代替官方说明。Pro 和 Max 的用量倍数见 [Claude Pro 和 Claude Max 怎么选](claude-pro-vs-max.md)。对照 ChatGPT、Grok 的用途，可以看 [怎么选](chatgpt-vs-claude-vs-grok.md)。准备开通时看 [开通前先核对什么](purchase-guide.md)，写代码再看 [程序员怎么选](ai-for-programmers.md)。
 
 ## 常见问题
 

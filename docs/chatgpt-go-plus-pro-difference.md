@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选"
-description: "对照 ChatGPT 个人档位 Free、Go、Plus、Pro 在消息、推理、图像、研究、记忆和 Codex 上的公开差别，并按使用频率说明先看哪一档。价格以官方定价页和商品页当时显示为准。套餐可能调整。ZeroAi 是第三方商店。质保订阅，售后有人管。"
+description: "对照 ChatGPT 个人档位 Free、Go、Plus、Pro 在消息、推理、图像、研究、记忆和 Codex 上的公开差别，并按使用频率说明先看哪一档。价格以官方定价页当时显示为准。套餐可能调整。"
 ---
 
 # ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选
@@ -37,11 +37,9 @@ Pro 可选 3 个用量档位。它由 GPT-6 Astra 提供 Pro 推理，ChatGPT �
 - 经常写稿、做图、做深度研究，或需要 GPT-6.2、Dots、定时任务、自定义 GPT 和更多 Codex，再看 Plus。日常个人使用，先确认 Plus 是否够用。
 - 需要更长的 ChatGPT 与 Codex 会话、不限量且更快的图片、最大深度研究和 400K 上下文，再比较 Pro 的 3 个用量档位。每月 API 额度有资格条件，并且可能变更。
 
-能用自己的支付方式在官网开通时，直接官方付款更省事。只充值到自己的账号，不要把密码或验证码交给他人。
+能用自己的支付方式在官网开通时，直接在官网付款。只使用你自己的账号，不要把密码交给他人。
 
-暂时没有能用的官网付款方式时，可以到第三方商店，把订阅充到你自己的账号。ZeroAi（https://zeroai.si）是第三方商店，不是 OpenAI 的合作方，也没有得到 OpenAI 授权。有没有货和质保范围，以商品页当时显示为准。
-
-开通前也可以看 [购买与兑换指南](purchase-guide.md)，以及 [ChatGPT、Claude 和 Grok 怎么选](chatgpt-vs-claude-vs-grok.md)。写代码时 Plus 和 Pro 的额度差别，见 [用 Codex 写代码要开哪一档](chatgpt-codex-plus-vs-pro.md)。
+开通前也可以看 [开通前先核对什么](purchase-guide.md)，以及 [ChatGPT、Claude 和 Grok 怎么选](chatgpt-vs-claude-vs-grok.md)。写代码时 Plus 和 Pro 的额度差别，见 [用 Codex 写代码要开哪一档](chatgpt-codex-plus-vs-pro.md)。
 
 ## 常见问题
 
@@ -52,9 +50,9 @@ Pro 可选 3 个用量档位。它由 GPT-6 Astra 提供 Pro 推理，ChatGPT �
 不能。免费档不支持定时任务，Codex 也只是有限使用。
 
 **Pro 只有一个套餐吗？**  
-不是。Pro 可选 3 个用量档位。价格以官方定价页和商品页当时显示为准。
+不是。Pro 可选 3 个用量档位。价格以官方定价页当时显示为准。
 
-**自己能付款，还要找商店吗？**  
-不必。能在官网用自己的支付方式开通时，直接官方付款更省事。商店只适合暂时没有可用付款方式、并且只充到自己账号的情况。
+**自己能付款，还要找别的入口吗？**  
+不必。能在官网用自己的支付方式开通时，直接在官网完成。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

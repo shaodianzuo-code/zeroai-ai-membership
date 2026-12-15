@@ -1,85 +1,42 @@
 ---
-title: "开通 ChatGPT Plus 会遇到什么问题？"
-description: "集中回答 ChatGPT Plus 能不能用人民币开通、Claude Pro 怎么看档位、SuperGrok 和 CDK 兑换要注意什么。有没有货、能不能退，都以商品页当时的说明为准。本仓库不能下单，也不保存卡密。售后请带上订单号提交工单。质保订阅，售后有人管。"
+title: "ChatGPT、Claude、Grok 订阅常见问题"
+description: "回答 ChatGPT、Claude 和 Grok 个人档位怎么区分、在哪里查看用量，以及能不能在官网自己付款。本仓库不下单，也不保存订单。"
 ---
 
-# 开通 ChatGPT Plus 会遇到什么问题？
+# ChatGPT、Claude、Grok 订阅常见问题
 
-下面补充 [README](../README.md) 里的常见问题。具体以 [https://zeroai.si](https://zeroai.si) 商品页和结算页当时显示为准。
+下面补充 [首页](../README.md) 里的问题。套餐包含什么、怎么计费，以各产品官方页面当时显示为准。
 
-ZeroAi 提供**质保订阅，售后有人管**。它是独立的第三方商店，不是 OpenAI、Anthropic 或 xAI 的授权经销商。
+## 关于这些说明
 
-## 关于商店
-
-**ZeroAi 是官方商店吗？**  
-不是。我们用人民币销售会员卡密或相应开通方式，把订阅充到你已有的账号。请自行阅读各产品官方使用条款，并判断是否适合通过第三方开通。
-
-**主站和 16688 店铺是什么关系？**  
-主站是 [https://zeroai.si](https://zeroai.si)。16688 上有同名店铺，商户号 S679986，地址是 [https://www.16688.com.cn/shop/S679986](https://www.16688.com.cn/shop/S679986)，可作核对入口。购买建议走主站。
+**这里是官方商店吗？**  
+不是。本仓库不是 OpenAI、Anthropic 或 xAI 的网站，也不代表这些公司。请自行阅读各产品的使用条款。
 
 **这个 GitHub 仓库能下单吗？**  
-不能。本仓库只做公开说明，不是下单系统，也不存储卡密或订单。
+不能。这里只做公开说明，不是下单系统，也不保存订单。
 
-## 关于开通
+## 关于档位
 
-**ChatGPT Plus 可以用人民币开通吗？**  
-可以到 [zeroai.si](https://zeroai.si) 查看当时是否有 ChatGPT Plus 或相关档位的商品，按该页说明下单和兑换。本仓库不保证某一档始终有货。
+**ChatGPT Plus 和 Pro 有什么不同？**  
+官方把 Plus 和 Pro 分成不同个人档位。Pro 还可能有不同用量档，例如 Pro 100、Pro 200、Pro 500。差别主要在用量和更高档能力。见 [ChatGPT 定价](https://chatgpt.com/pricing/) 和 [产品对照](chatgpt-vs-claude-vs-grok.md)。
 
-**ChatGPT Pro 和 Plus 有什么不同？**  
-官方把 Plus 和 Pro 分成不同个人档位，Pro 还可能有不同用量档（例如 Pro 100 / Pro 200 / Pro 500）。差别主要在用量和更高档能力，详见 [ChatGPT 定价](https://chatgpt.com/pricing/) 和本仓库的 [产品对照](chatgpt-vs-claude-vs-grok.md)。下单时认准商品名称，不要混用不同档位的兑换说明。
+**Claude Pro、Max 和 Ultra 是什么关系？**  
+这是官方个人付费档的不同用量级别：Pro 面向日常使用，Max 和 Ultra 面向更高用量。见 [Claude 定价](https://claude.com/pricing)。
 
-**Claude Pro 怎么开？**  
-在商品页确认是 Pro 还是其他档位，以及账号是否符合该页写明的条件，付款后按订单中的兑换说明操作。部分 Claude 商品需要填写组织 ID，可在 Claude 网页版「设置 → 账号」中查看。
+**SuperGrok 和 Grok 的 Plus、Premium、Super、Ultra 是一回事吗？**  
+不一定只是改名。官方目前常把新购个人套餐放在 The X Subscription 下，并说明已有的旧套餐可以继续使用。见 [官方订阅说明](https://docs.grok.com/x-subscription/pricing)。
 
-**Claude Max、Ultra 和 Pro 是什么关系？**  
-这是官方个人付费档的不同用量级别：Pro 面向日常使用，Max、Ultra 面向更高用量。商店是否出售，以商品页为准。官方说明见 [Claude 定价](https://claude.com/pricing)。
+**必须使用自己的账号吗？**  
+是。订阅应开在你自己注册、自己保管的账号上。不要把密码交给任何人。
 
-**SuperGrok 和 Grok 的 Plus / Premium / Super / Ultra 是一回事吗？**  
-不一定只是改名那么简单。官方目前常把新购个人套餐放在 The X Subscription 下，并说明已有的 SuperGrok 等旧套餐可以继续使用。请以你要买的那件商品名称、商品页，以及 [官方订阅说明](https://docs.grok.com/x-subscription/pricing) 为准。
+## 关于付款和价格
 
-**必须先有自己的账号吗？**  
-是。请充到你自己注册、自己控制的账号。不要把密码或验证码交给任何人。
+**我能在官网自己付款，还要看别的入口吗？**  
+不必。能在官网或应用商店用自己的支付方式开通时，直接在那里完成通常更省事。
 
-**账号里已经有未到期的同类会员，还能买吗？**  
-不一定。请先阅读该商品页关于续费、叠加或冲突的说明，再决定是否下单。
+**这里的价格是固定的吗？**  
+本仓库不标价。不要以仓库、截图或转载里的数字为准，请看官方定价页当时的标价。
 
-**账号正在欠费或逾期，可以买吗？**  
-先看该商品页是否允许这种状态的账号开通。不符合说明就不要下单。
+相关文章：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 说明](claude-pro-guide.md)、[SuperGrok 与 Grok 档位](supergrok-guide.md)、[开通前先核对什么](purchase-guide.md)、[怎么保护自己的账号](avoid-scams.md)。
 
-## 关于付款、卡密和兑换
-
-**支持哪些付款方式？**  
-以结算页当时提供的为准，常见为支付宝、微信支付、USDT。
-
-**付款后要等多久？**  
-付款成功后一般由系统自动发货，卡密显示在「订单详情」。若填写了邮箱，通常也会收到邮件。若迟迟没有卡密，请带着订单号提交站内工单，不要先把卡密发给陌生人「代查」。
-
-**卡密可以先买着以后再用吗？**  
-不建议。请尽量在购买当天兑换。长时间存放可能因官方规则调整而无法使用。
-
-**兑换时要不要提供密码？**  
-不要把账号密码、邮箱密码、验证码或恢复码提供给任何人，包括自称客服的人。只按商品页要求填写必要信息（例如部分 Claude 商品需要的组织 ID）。
-
-**兑换成功后在哪里查看？**  
-回到 ChatGPT、Claude 或 Grok 的官方网站或应用，登录你自己的账号，查看订阅或会员状态。
-
-## 关于价格和质保
-
-**这里的价格是不是固定的？**  
-不是。价格会变。不要以本仓库、截图或转载里的数字为准，请到 [zeroai.si](https://zeroai.si) 查看当时标价。
-
-**质保包含什么？**  
-**质保订阅，售后有人管。** 一般是订阅本身的质保，例如在商品页写明的质保期内掉订阅，按该页规则处理。遇到封号、到账或兑换问题，也可以联系售后处理。各商品如有不同，以商品页为准。
-
-**充值成功后能退吗？**  
-以该商品页为准。不少商品写明兑换或充值成功后不退不换。
-
-**我能在官网自己付款，还要用 ZeroAi 吗？**  
-不是必须。能在官网或应用商店用自己的支付方式顺利开通时，直接走官方付款通常更省事。
-
-## 售后怎么联系
-
-- 售后请优先使用 [zeroai.si](https://zeroai.si) 的「个人中心 → 在线工单」，并提供订单号。
-- 商店不会通过站外私信主动联系你。请不要相信冒充客服、向你索要密码或验证码的消息。
-
-相关文章：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[SuperGrok 订阅](supergrok-guide.md)、[怎么充值](purchase-guide.md)、[CDK 避坑](avoid-scams.md)。
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

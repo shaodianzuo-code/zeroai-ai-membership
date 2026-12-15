@@ -9,7 +9,7 @@ export const DEFAULT_API_BASE = 'https://zeroai.si/api/v1/storefront';
 export const DEFAULT_SITE_ORIGIN = 'https://zeroai.si';
 
 export const INSTRUCTIONS =
-  '只读查询 ZeroAi（https://zeroai.si）的 AI 会员与 CDK 商品、库存和购买链接。不能代下单，也不能代付款。质保订阅，售后有人管。';
+  '只读查询 ZeroAi（https://zeroai.si）的 AI 会员与 CDK 商品、库存和购买链接。不下单，也不付款。质保订阅，售后有人管。';
 
 export const TOOLS = {
   list_categories: '列出 ZeroAi 可浏览的商品分类。只读，不下单。质保订阅，售后有人管。',
@@ -20,7 +20,7 @@ export const TOOLS = {
   check_stock:
     '按正整数商品 ID 查询库存，并可指定 SKU。结果转述店面接口，不一定等于实时可购数量。质保订阅，售后有人管。',
   get_purchase_guide:
-    '说明如何在 ZeroAi 网站自行查看商品并下单。可附带某个商品的购买链接。不能代下单，也不能代付款。质保订阅，售后有人管。',
+    '说明如何在 ZeroAi 网站自行查看商品并下单。可附带某个商品的购买链接。不下单，也不付款。质保订阅，售后有人管。',
   get_announcement: '读取 ZeroAi 站点公告的公开文本。质保订阅，售后有人管。',
 } as const;
 

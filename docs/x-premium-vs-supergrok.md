@@ -64,6 +64,6 @@ description: "说明旧的 X Premium、旧的 SuperGrok 和新的 The X Subscrip
 **额度是按条数算的吗？**  
 不是固定条数。Grok、Cursor 里的 Grok 模型和 Grok Bot 共用一份额度。用了多少以账户里的用量显示为准。
 
-相关页面：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[SuperGrok 订阅说明](supergrok-guide.md)，[三家怎么选](chatgpt-vs-claude-vs-grok.md)。
+相关页面：[SuperGrok 与 Grok 档位](supergrok-guide.md)，[三家怎么选](chatgpt-vs-claude-vs-grok.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

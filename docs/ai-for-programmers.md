@@ -1,6 +1,6 @@
 ---
 title: "程序员选 Claude 还是 ChatGPT？"
-description: "程序员可以按每天的用量和要用的编程工具，在 Claude 与 ChatGPT 之间选择，而不是直接上最高档。本文说明 Claude Code 和 ChatGPT 里的编程辅助各适合什么情况。代码仍要自己测试，不要把密钥贴进对话。质保订阅，售后有人管。"
+description: "程序员可以按每天的用量和要用的编程工具，在 Claude 与 ChatGPT 之间选择，而不是直接上最高档。本文说明 Claude Code 和 ChatGPT 里的编程辅助各适合什么情况。代码仍要自己测试，不要把密钥贴进对话。"
 ---
 
 # 程序员选 Claude 还是 ChatGPT？
@@ -39,7 +39,7 @@ Grok 也能回答编程问题，但多数开发者先在 Claude 和 ChatGPT 之�
 
 ## 和开通方式的关系
 
-选好产品之后，优先给自己正在用的那个账号开通。能在对应官网或应用商店付款，就在那里开通。暂时没有可用付款方式时，再看第三方商店里与该档位同名的商品，并只充到你自己的账号。第三方商店不是这些公司的授权经销商。步骤见 [ChatGPT Plus 怎么充值](purchase-guide.md)。Claude 档位见 [Claude Pro 人民币订阅](claude-pro-guide.md)。只比较 ChatGPT 里 Plus 和 Pro 的编程额度，见 [用 Codex 写代码要开哪一档](chatgpt-codex-plus-vs-pro.md)。备用店铺：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
+选好产品之后，优先给自己正在用的那个账号开通。能在对应官网或应用商店付款，就在那里开通。Claude 档位见 [Claude Pro 说明](claude-pro-guide.md)。只比较 ChatGPT 里 Plus 和 Pro 的编程额度，见 [用 Codex 写代码要开哪一档](chatgpt-codex-plus-vs-pro.md)。开通前的核对见 [开通前先核对什么](purchase-guide.md)。
 
 ## 常见问题
 

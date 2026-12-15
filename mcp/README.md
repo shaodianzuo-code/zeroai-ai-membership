@@ -8,17 +8,17 @@ MCP 已迁到 [zeroai-mcp](https://github.com/shaodianzuo-code/zeroai-mcp) 仓�
 
 ZeroAi 是独立的第三方商店。本服务只查询公开商品信息，并给出 `https://zeroai.si/product/{id}`，由你自己在网站完成购买。价格字段来自商店接口，本说明不标价。
 
-部分不适合公开展示的商品不会返回，验证码接收类商品也不会返回。
+部分不适合公开展示的商品不会返回。
 
 ## English
 
 Read-only MCP for the [ZeroAi](https://zeroai.si) storefront. Browse AI membership and CDK products, check stock, and get a purchase link. It does not place orders or take payment.
 
-质保订阅，售后有人管。 Subscription warranty, ban protection, and after-sales support included.
+质保订阅，售后有人管。 After-sales support is available through the store.
 
 ZeroAi is an independent third-party store. The server only reads the public catalog and returns `https://zeroai.si/product/{id}` so you can buy on the site yourself. Price fields are passed through from the store API. This document does not quote them.
 
-Some products that are not suitable for public listing are left out, as are verification-code products.
+Some products that are not suitable for public listing are left out.
 
 ## 工具 / Tools
 
@@ -198,7 +198,7 @@ npx：
 ## 示例提示 / Example prompts
 
 - 列出 ZeroAi 的商品分类
-- 搜索 Grok 的 CDK
+- 搜索 Grok 会员
 - 查看商品 27 的说明和购买链接
 - 商品 27 的库存是什么状态
 - 我想自己在网站上买商品 27，步骤是什么
@@ -207,7 +207,7 @@ npx：
 English:
 
 - List the ZeroAi categories
-- Search CDK products for Grok
+- Search Grok membership products
 - Show product 27 and its purchase link
 - What is the stock status for product 27
 - How do I buy product 27 on the website myself

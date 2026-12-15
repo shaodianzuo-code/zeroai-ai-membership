@@ -38,7 +38,7 @@ API 密钥单独计费，不走上面这份包含额度。
 
 生成的代码要自己读、自己跑测试，尤其是权限、支付和数据迁移。不要把密钥贴进对话。会员不改变这一点。若你的仓库主要在 Claude Code 里改，档位按 Claude 的用量来选，见 [Claude Pro 和 Max 怎么选](claude-pro-vs-max.md)，以及 [程序员选 Claude 还是 ChatGPT](ai-for-programmers.md)。
 
-能在官网用自己的支付方式开通，就在官网开通。只充到你自己的账号。第三方商店不是 OpenAI 的授权经销商。
+能在官网用自己的支付方式开通，就在官网开通。只使用你自己的账号。本页不代表 OpenAI。
 
 ## 常见问题
 
@@ -57,6 +57,6 @@ API 密钥单独计费，不走上面这份包含额度。
 **代码跑不通，换 Pro 就会好吗？**  
 不会。换档增加的是额度和速度模式，不保证生成结果正确。
 
-相关页面：[ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)，[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)，[Go、Plus、Pro 区别](chatgpt-go-plus-pro-difference.md)，[Claude Pro 和 Max](claude-pro-vs-max.md)。
+相关页面：[ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)，[Go、Plus、Pro 区别](chatgpt-go-plus-pro-difference.md)，[Claude Pro 和 Max](claude-pro-vs-max.md)。
 
 需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT、Claude 和 Grok 该怎么选？"
-description: "按写文章、查资料、写代码和关注较新信息，对照 ChatGPT、Claude 和 Grok 的个人档位名称。帮助决定先看哪一档，不排名，也不承诺使用效果。开通只充到自己的账号。金额以商品页为准。质保订阅，售后有人管。"
+description: "按写文章、查资料、写代码和关注较新信息，对照 ChatGPT、Claude 和 Grok 的个人档位名称。帮助决定先看哪一档。不排名，也不承诺使用效果。金额以各官方定价页为准。"
 ---
 
 # ChatGPT、Claude 和 Grok 该怎么选？
@@ -13,7 +13,7 @@ description: "按写文章、查资料、写代码和关注较新信息，对照
 - [Claude 定价](https://claude.com/pricing)
 - [xAI / Grok 订阅说明](https://docs.grok.com/x-subscription/pricing)
 
-若你打算通过 [ZeroAi](https://zeroai.si) 用人民币开通，具体在售商品、价格和兑换方式以商店商品页为准。ZeroAi 提供**质保订阅，售后有人管**，但不是上述公司的授权经销商。
+开通时只使用你自己的账号。能在官网付款时，直接在官网完成。
 
 ## 先看使用场景
 
@@ -60,7 +60,7 @@ Grok 由 xAI 提供。根据官方订阅说明：
 - 面向新自行开通的个人用户，套餐常被放在 **The X Subscription** 这一名称下，档位包括 **Plus**、**Premium**、**Super**、**Ultra**（另有免费档）
 - 已经存在的 **SuperGrok**、X Premium、Cursor 等旧套餐，官方说明是可以继续使用；是否改到新名称的套餐，由用户自己决定
 
-因此，你在资料里可能同时看到「SuperGrok」和「Grok / The X Subscription」。在 ZeroAi 下单时，请以商品名称和商品页说明为准，不要只凭习惯里的旧名称下单。
+因此，你在资料里可能同时看到「SuperGrok」和「Grok / The X Subscription」。核对时以官方页面上的名称为准，不要只凭习惯里的旧名称判断。
 
 ## 选择时可以问自己的三个问题
 
@@ -68,10 +68,6 @@ Grok 由 xAI 提供。根据官方订阅说明：
 2. **我是缺用量，还是缺某个产品里的工具？** 例如需要 Claude Code，应看 Claude 的付费档；需要 ChatGPT 里的 Codex 或图像能力，应看 ChatGPT 的对应档位。
 3. **我能不能在官网自己付款？** 如果可以，直接走官方付款通常更省事，条款和账单也以官方为准。
 
-## 和 ZeroAi 的关系
+分产品看：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 说明](claude-pro-guide.md)、[SuperGrok 与 Grok 档位](supergrok-guide.md)。更多问答见 [常见问题](faq.md)。
 
-- 本页帮助你理解产品差异，不代替商品页。
-- 商店是否在售某一档、用哪种方式开通、质保如何计算，只以 [zeroai.si](https://zeroai.si) 当时商品页为准。
-- 备用核对入口：[16688 店铺 S679986](https://www.16688.com.cn/shop/S679986)。
-- 售后规则仍是：**质保订阅，售后有人管。** 详见仓库 [首页](../README.md) 和 [常见问题](faq.md)。
-- 分产品看：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 人民币订阅](claude-pro-guide.md)、[Grok 会员代充和 SuperGrok 订阅](supergrok-guide.md)。
+需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）

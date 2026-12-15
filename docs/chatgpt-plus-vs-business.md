@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Plus 和 ChatGPT Business（原 Team）有什么区别？个人和小团队怎么选"
-description: "按 2026 年 12 月 10 日的 ChatGPT 定价页、Business 定价页和帮助中心，对照 Plus 个人套餐与 Business（原 Team）的工作区、席位计费、管理控制和数据是否默认用于训练。美元标价以帮助中心当时页面为准。ZeroAi 是第三方商店，不是 OpenAI 合作方。"
+description: "按 2026 年 12 月 10 日的 ChatGPT 定价页、Business 定价页和帮助中心，对照 Plus 个人套餐与 Business（原 Team）的工作区、席位计费、管理控制和数据是否默认用于训练。美元标价以帮助中心当时页面为准。"
 ---
 
 # ChatGPT Plus 和 ChatGPT Business（原 Team）有什么区别？个人和小团队怎么选
@@ -26,7 +26,7 @@ Plus 面向个人，Business 是组织自助开通的共享工作区。帮助中
 
 自己一个人用，先看 Plus。定价页写明 Go、Free 和 Plus 面向个人，Business 面向企业。不需要共享工作区、统一账单和管理员时，按个人计划比较即可。Plus 和 Go、Pro 在写作与图像上的差别，见 [Go、Plus、Pro 怎么选](chatgpt-go-plus-pro-difference.md)。写代码时的额度，见 [用 Codex 写代码要开哪一档](chatgpt-codex-plus-vs-pro.md)。
 
-能在官网用自己的信用卡开通，就在官网开通。暂时没有可用的官网付款方式时，到商品页看当时有哪些个人套餐。ZeroAi（https://zeroai.si）是第三方商店，不是 OpenAI 的合作方，也没有得到 OpenAI 授权。有没有某一档，以 [zeroai.si](https://zeroai.si) 商品页当时显示为准。下单前的核对见 [购买与兑换指南](purchase-guide.md)。
+能在官网用自己的支付方式开通，就在官网开通。开通前的核对见 [开通前先核对什么](purchase-guide.md)。
 
 ## 小团队选哪个
 
