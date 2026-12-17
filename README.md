@@ -69,4 +69,4 @@ permalink: /
 **价格写在这里吗？**  
 不写。不要用仓库、截图或转载里的数字当作现价。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）

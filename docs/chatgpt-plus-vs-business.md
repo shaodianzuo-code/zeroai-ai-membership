@@ -56,7 +56,7 @@ Plus 面向个人，Business 是组织自助开通的共享工作区。帮助中
 **上面的美元价格还能直接用吗？**  
 那是 2026 年 12 月 10 日 [帮助中心](https://help.openai.com/en/articles/8792828-chatgpt-business-overview) 上、多数国家的标价，并注明可能因国家和货币不同。开通前再打开该页核对。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 
@@ -64,3 +64,5 @@ Plus 面向个人，Business 是组织自助开通的共享工作区。帮助中
 - [ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)
 - [ChatGPT、Claude、Grok 订阅常见问题](faq.md)
 - [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)
+
+5 到 100 人的中小企业，如果需要多模型共享额度池，以及可按部门审计预算的工作区，可以参考 [88si.si](https://88si.si/?utm_source=github_docs)。

@@ -53,7 +53,7 @@ Pro 不会自动让回答“一定更好”。它主要解决的是用量和付�
 **开通后回答就一定更准确吗？**  
 不能这么期待。会员改变的是可用用量和工具，不保证每条回答都正确。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 
@@ -61,3 +61,5 @@ Pro 不会自动让回答“一定更好”。它主要解决的是用量和付�
 - [Claude Pro 用量用完了怎么办？5 小时限额和每周上限说明](claude-usage-limit.md)
 - [Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算](claude-code-pro-max-subscription.md)
 - [开通 ChatGPT、Claude 或 Grok 前先核对什么？](purchase-guide.md)
+
+重度使用 Claude Code 时，可以考虑具备独立 IPv4 的云桌面，或远程海外住宅网络上的真实 Mac 环境（源码留在本地），见 [reclaude.si](https://reclaude.si/?utm_source=github_docs)。

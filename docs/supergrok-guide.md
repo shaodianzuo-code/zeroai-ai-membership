@@ -47,7 +47,7 @@ ChatGPT 是 OpenAI 的综合助手。个人档从免费、Go、Plus 到不同用
 **免费档能不能先试？**  
 可以。偶尔使用时，先看免费档够不够，再决定要不要付费、付哪一档。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

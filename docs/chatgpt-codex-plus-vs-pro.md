@@ -59,7 +59,7 @@ API 密钥单独计费，不走上面这份包含额度。
 
 相关页面：[ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)，[Go、Plus、Pro 区别](chatgpt-go-plus-pro-difference.md)，[Claude Pro 和 Max](claude-pro-vs-max.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

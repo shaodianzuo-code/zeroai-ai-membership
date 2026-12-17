@@ -52,7 +52,7 @@ Business 的包含次数，这次核对的帮助页同样没有给出固定条�
 **个人套餐在哪里开通？**  
 能在官网用自己的支付方式开通，就直接开通。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

@@ -55,7 +55,7 @@ Pro 可选 3 个用量档位。它由 GPT-6 Astra 提供 Pro 推理，ChatGPT �
 **自己能付款，还要找别的入口吗？**  
 不必。能在官网用自己的支付方式开通时，直接在官网完成。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 
