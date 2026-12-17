@@ -66,7 +66,7 @@ description: "说明旧的 X Premium、旧的 SuperGrok 和新的 The X Subscrip
 
 相关页面：[SuperGrok 与 Grok 档位](supergrok-guide.md)，[三家怎么选](chatgpt-vs-claude-vs-grok.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

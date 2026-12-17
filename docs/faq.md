@@ -39,7 +39,7 @@ description: "回答 ChatGPT、Claude 和 Grok 个人档位怎么区分、在哪
 
 相关文章：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 说明](claude-pro-guide.md)、[SuperGrok 与 Grok 档位](supergrok-guide.md)、[开通前先核对什么](purchase-guide.md)、[怎么保护自己的账号](avoid-scams.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

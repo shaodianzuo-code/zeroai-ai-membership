@@ -1,6 +1,7 @@
 ---
 title: "ChatGPT、Claude 和 Grok 的说明在哪？"
 description: "购买和档位说明已经移到单独的指南页。本页只保留入口。下单前请先核对商品名和官方定价页。"
+sitemap: false
 ---
 
 # ChatGPT、Claude 和 Grok 的说明在哪？
@@ -11,7 +12,7 @@ description: "购买和档位说明已经移到单独的指南页。本页只保
 - [首页](README.md)
 - [常见问题](docs/faq.md)
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

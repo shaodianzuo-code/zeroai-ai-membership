@@ -18,7 +18,7 @@ description: "开通前确认账号是你自己的，看清档位名称，并优
 
 相关说明：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 说明](claude-pro-guide.md)、[SuperGrok 与 Grok 档位](supergrok-guide.md)、[常见问题](faq.md)、[怎么保护自己的账号](avoid-scams.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

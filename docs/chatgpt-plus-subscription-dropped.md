@@ -59,7 +59,7 @@ Google Play：在付款用的 Google 账户里看 ChatGPT 订阅是否仍有效�
 
 相关页面：[取消自动续费](cancel-ai-subscription-auto-renew.md)，[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

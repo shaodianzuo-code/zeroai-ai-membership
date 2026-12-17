@@ -20,7 +20,7 @@ description: "只用自己的账号，不要把密码交给任何人，并优先
 **对方说可以代为登录，可以吗？**  
 不可以。登录应留在你自己手上。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

@@ -55,7 +55,7 @@ description: "学生用 ChatGPT、Claude 或 Grok 写论文、做 PPT 时，可�
 **做小组作业时可以共用一个账号吗？**  
 不建议。账号由你自己控制更合适。多人共用、频繁更换登录环境，可能影响账号状态，这和会员档位无关。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

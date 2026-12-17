@@ -46,7 +46,7 @@ iOS 上的订阅走 Apple，Android 上的订阅走 Google Play，需要到对�
 **页面上找不到取消按钮怎么办？**  
 先分清这笔订阅是在网页、Apple 还是 Google Play。ChatGPT 看不到账单时，换一个浏览器用同一账号再试。Grok 的按钮打不开时，可换无痕窗口或其他浏览器。菜单若和本文不一致，以官方帮助中心为准。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

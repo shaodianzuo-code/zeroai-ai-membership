@@ -70,7 +70,7 @@ Grok 由 xAI 提供。根据官方订阅说明：
 
 分产品看：[国内怎么开通 ChatGPT Plus](chatgpt-plus-how-to-subscribe.md)、[Claude Pro 说明](claude-pro-guide.md)、[SuperGrok 与 Grok 档位](supergrok-guide.md)。更多问答见 [常见问题](faq.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 

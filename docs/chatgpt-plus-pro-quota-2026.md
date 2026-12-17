@@ -85,7 +85,7 @@ OpenAI 帮助中心说明，从 2026 年 12 月开始，Plus、Pro 等套餐的�
 
 相关页面：[用 Codex 写代码要开 ChatGPT Plus 还是 Pro](chatgpt-codex-plus-vs-pro.md)，[ChatGPT Go、Plus、Pro 有什么区别](chatgpt-go-plus-pro-difference.md)。
 
-需要用人民币开通可以看 ZeroAi：https://zeroai.si（质保订阅，售后有人管）
+需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
 
 ## 相关文章
 
