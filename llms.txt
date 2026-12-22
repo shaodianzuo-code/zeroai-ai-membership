@@ -21,6 +21,8 @@
 - [X Premium 和 SuperGrok 有什么区别？Grok 会员怎么选](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/x-premium-vs-supergrok.html): 说明旧的 X Premium、旧的 SuperGrok 和新的 The X Subscription 不是同一个套餐，并按 Plus、Premium、Super、Ultra 的公开用量倍数选择。
 - [学生用 AI 写论文、做 PPT 怎么选？](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/ai-for-students.html): 写论文和做 PPT 时可以用来列提纲和改句子，不能代替自己交作业，并应先看学校规定、逐条核对引用。
 - [程序员选 Claude 还是 ChatGPT？](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/ai-for-programmers.html): 按每天的用量和要用的编程工具，在 Claude Code 与 ChatGPT 的编程辅助之间选择，而不是直接上最高档。
+- [用 Cursor、Claude Code 写网站为什么总像默认模板？](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/vibui-ai-website-prompts.html): 说明短提示词为什么容易做出默认模板，以及怎样用结构化纯文本提示词做落地页、交互动效和 AI 视频。
+- [Claude Code 本地开发、稳定网络和手机远程审批怎么安排](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/reclaude-claude-code-guide.html): 分开说明代码留在本机、网络环境稳定，以及出门后用手机审批 Claude Code 会话时，Linux 云主机、Mac mini 和手机 App 各解决什么。
 - [ChatGPT、Claude、Grok 会员怎么取消自动续费？](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/cancel-ai-subscription-auto-renew.html): 取消自动续费要回到当初订阅的平台操作，卸载应用或删除账号都不等于取消。
 - [开通 ChatGPT、Claude 或 Grok 前先核对什么？](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/purchase-guide.html): 开通前确认账号是自己的，看清档位名称，并优先使用产品官网或应用商店的付款方式。
 - [开通会员时怎么保护自己的账号？](https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/avoid-scams.html): 只用自己的账号，不要把密码交给任何人，并优先在产品官网或应用商店付款。

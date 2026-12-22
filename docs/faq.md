@@ -47,3 +47,7 @@ description: "回答 ChatGPT、Claude 和 Grok 个人档位怎么区分、在哪
 - [ChatGPT、Claude、Grok 会员怎么取消自动续费？](cancel-ai-subscription-auto-renew.md)
 - [ChatGPT Plus 订阅掉了、续费失败或显示免费版怎么办？](chatgpt-plus-subscription-dropped.md)
 - [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
+- [用 Cursor、Claude Code 写网站为什么总像默认模板？](vibui-ai-website-prompts.md)
+- [Claude Code 本地开发、稳定网络和手机远程审批](reclaude-claude-code-guide.md)
+
+用结构化提示词做网站，见 [VibUI](https://vibui.dev/?utm_source=github_docs)。Claude Code 本地接入和手机审批，见 [ReClaude](https://reclaude.si/?utm_source=github_docs)。

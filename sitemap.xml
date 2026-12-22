@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shaodianzuo-code.github.io/zeroai-ai-membership/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/ai-for-programmers.html</loc>
@@ -81,8 +81,16 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/reclaude-claude-code-guide.html</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/supergrok-guide.html</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/vibui-ai-website-prompts.html</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://shaodianzuo-code.github.io/zeroai-ai-membership/docs/x-premium-vs-supergrok.html</loc>
