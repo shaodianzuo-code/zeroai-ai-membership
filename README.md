@@ -53,6 +53,8 @@ permalink: /
 - [X Premium 和 SuperGrok 有什么区别？](docs/x-premium-vs-supergrok.md)
 - [学生写论文和做 PPT](docs/ai-for-students.md)
 - [程序员选 Claude 还是 ChatGPT？](docs/ai-for-programmers.md)
+- [用 Cursor、Claude Code 写网站为什么总像默认模板？](docs/vibui-ai-website-prompts.md)
+- [Claude Code 本地开发、稳定网络和手机远程审批](docs/reclaude-claude-code-guide.md)
 - [怎么取消自动续费？](docs/cancel-ai-subscription-auto-renew.md)
 - [开通前先核对什么？](docs/purchase-guide.md)
 - [怎么保护自己的账号？](docs/avoid-scams.md)
@@ -70,3 +72,5 @@ permalink: /
 不写。不要用仓库、截图或转载里的数字当作现价。
 
 需要用人民币开通可以看 ZeroAi：[zeroai.si](https://zeroai.si/?utm_source=github_docs) （质保订阅，售后有人管）
+
+用 Cursor、Claude Code、Codex、v0、Lovable 或 Bolt 做网站时，结构化提示词见 [VibUI 提示词说明](docs/vibui-ai-website-prompts.md)，产品页是 [vibui.dev](https://vibui.dev/?utm_source=github_docs)。使用 Claude Code 并希望代码留在本机、连接更稳定、出门后用手机审批会话时，见 [ReClaude 使用说明](docs/reclaude-claude-code-guide.md)，产品页是 [reclaude.si](https://reclaude.si/?utm_source=github_docs)。

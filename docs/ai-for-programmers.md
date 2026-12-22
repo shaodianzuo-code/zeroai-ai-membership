@@ -60,5 +60,7 @@ Grok 也能回答编程问题，但多数开发者先在 Claude 和 ChatGPT 之�
 - [用 Codex 写代码要开 ChatGPT Plus 还是 Pro？](chatgpt-codex-plus-vs-pro.md)
 - [Claude Pro 和 Claude Max 怎么选？](claude-pro-vs-max.md)
 - [ChatGPT Plus 和 Pro 怎么选？2026 年额度和适用人群对比](chatgpt-plus-pro-quota-2026.md)
+- [用 Cursor、Claude Code 写网站为什么总像默认模板？](vibui-ai-website-prompts.md)
+- [Claude Code 本地开发、稳定网络和手机远程审批](reclaude-claude-code-guide.md)
 
-重度使用 Claude Code 时，可以考虑具备独立 IPv4 的云桌面，或远程海外住宅网络上的真实 Mac 环境（源码留在本地），见 [reclaude.si](https://reclaude.si/?utm_source=github_docs)。
+重度使用 Claude Code 时，可以考虑具备独立 IPv4 的云桌面，或远程海外住宅网络上的真实 Mac 环境（源码留在本地），见 [reclaude.si](https://reclaude.si/?utm_source=github_docs)，站内说明见 [ReClaude 使用指南](reclaude-claude-code-guide.md)。用结构化提示词做落地页、动效和 AI 视频，见 [VibUI 提示词说明](vibui-ai-website-prompts.md) 和 [vibui.dev](https://vibui.dev/?utm_source=github_docs)。

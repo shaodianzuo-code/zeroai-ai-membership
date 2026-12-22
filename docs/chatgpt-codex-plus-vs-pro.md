@@ -67,3 +67,7 @@ API 密钥单独计费，不走上面这份包含额度。
 - [程序员选 Claude 还是 ChatGPT？](ai-for-programmers.md)
 - [ChatGPT Go、Plus、Pro 有什么区别？个人套餐怎么选](chatgpt-go-plus-pro-difference.md)
 - [Claude Code 要什么订阅？Pro、Max 能不能用，额度怎么算](claude-code-pro-max-subscription.md)
+- [用 Cursor、Claude Code 写网站为什么总像默认模板？](vibui-ai-website-prompts.md)
+- [Claude Code 本地开发、稳定网络和手机远程审批](reclaude-claude-code-guide.md)
+
+用 Codex 做网站页面时，结构化提示词见 [VibUI 提示词说明](vibui-ai-website-prompts.md) 和 [vibui.dev](https://vibui.dev/?utm_source=github_docs)。若你同时使用 Claude Code，本地接入和手机审批见 [ReClaude 使用指南](reclaude-claude-code-guide.md) 和 [reclaude.si](https://reclaude.si/?utm_source=github_docs)。
